@@ -1,0 +1,96 @@
+
+/* Base Light Theme Colors - Now Subtle & Low-Contrast */
+/* Base Light Theme Colors - Ultra Matte Slate */
+:root {
+  --bg-primary: #e5e7eb; /* Cool, dark-toned concrete gray */
+  --bg-card: #f3f4f6;    /* Soft gray cards instead of white */
+  --text-main: #0f172a;   /* Deep slate for high-contrast, comfortable reading */
+  --border-color: #d1d5db; /* Noticeable but soft border */
+}
+
+/* Super Dark Theme Colors (Deep Midnight Obsidian - Stays the same) */
+[data-theme='dark'] {
+  --bg-primary: #0b0f19; 
+  --bg-card: #121824;    
+  --text-main: #f8f9fa;   
+  --border-color: #1e293b; 
+}
+
+/* Global body overrides to handle the smooth transition */
+body {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-main) !important;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Custom class helpers to apply our theme colors */
+.themed-bg {
+  background-color: var(--bg-card) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-color) !important;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.themed-text {
+  color: var(--text-main) !important;
+}
+/* Custom Purple styling for progress elements inside the skills component */
+.skill-bar-progress .progress-bar {
+  background-color: #a855f7 !important; /* Bright Electric Purple */
+  border-radius: 50px;
+}
+
+/* Hover effects for card blocks to keep it feeling highly dynamic */
+.transition-card {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.transition-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(168, 85, 247, 0.1) !important;
+}
+
+/* Custom override for the active pill background tint */
+.bg-primary {
+  background-color: #a855f7 !important;
+}
+/* 1. Prevent the Sticky Navbar from covering section titles */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px; /* Adjust this to match the exact height of your Navbar */
+}
+
+/* 2. Fix the faded text opacity in Super Dark Theme */
+[data-theme='dark'] .text-muted {
+  color: #94a3b8 !important; /* Brighter, high-contrast slate gray */
+}
+
+[data-theme='dark'] .fw-bold {
+  color: #ffffff !important;
+}
+.text-purple {
+  color: #7952b3 !important; /* Authentic Bootstrap Purple */
+}
+.tech-icon-hover:hover {
+  transform: scale(1.2);
+}
+/* Custom form controls adapting seamlessly to light and dark modes */
+.custom-form-input {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-main) !important;
+  border: 1px solid var(--border-color) !important;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.custom-form-input:focus {
+  border-color: #a855f7 !important;
+  box-shadow: 0 0 0 0.25rem rgba(168, 85, 247, 0.25) !important;
+}
+
+/* Fix dark mode placeholder text contrast */
+[data-theme='dark'] .custom-form-input::placeholder {
+  color: #64748b;
+}
+.text-pink {
+  color: #e10098 !important; /* GraphQL Pink */
+}
