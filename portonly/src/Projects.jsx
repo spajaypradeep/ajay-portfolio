@@ -7,7 +7,6 @@ function Projects() {
       title: "Advanced Developer Portfolio",
       status: "Live",
       description: "A sleek, single-page professional portfolio built with React and Bootstrap. Features a custom vertical sidebar layout, active filtering systems, and a midnight dark theme toggle.",
-      // Only keep the icon classes and a tooltip title for accessibility
       logos: [
         { class: "bi-react text-info", title: "React" },
         { class: "bi-bootstrap-fill text-purple", title: "Bootstrap 5" },
@@ -16,6 +15,31 @@ function Projects() {
       ],
       link: "#home",
       icon: "bi-layout-sidebar-vertical"
+    },
+    {
+      title: "Bicycle Rental Landing Page",
+      status: "Live",
+      description: "A clean, modern landing page for a local bicycle rental service featuring dynamic fleet browsing, hourly rate calculators, and an instant booking interface.",
+      logos: [
+        { class: "bi-react text-info", title: "React" },
+        { class: "bi-bootstrap-fill text-purple", title: "Bootstrap 5" },
+        { class: "bi-filetype-css text-primary", title: "CSS3" }
+      ],
+      link: "https://spajaypradeep.github.io/Ecoride",
+      icon: "bi-bicycle"
+    },
+    {
+      title: "Load Match AI",
+      status: "Live",
+      description: "An AI-powered load-matching platform designed for MSME cargo transport to optimize route efficiency, lower fuel consumption, and streamline freight logistics.",
+      logos: [
+        { class: "bi-cpu-fill text-danger", title: "AI/ML" },
+        { class: "bi-react text-info", title: "React" },
+        { class: "bi-server text-success", title: "Node.js" },
+        { class: "bi-truck text-warning", title: "Logistics API" }
+      ],
+      link: "https://spajaypradeep.github.io/load-match-ai",
+      icon: "bi-truck"
     },
     {
       title: "Productivity Chrome Extension",
@@ -29,6 +53,7 @@ function Projects() {
       link: "#projects",
       icon: "bi-google"
     },
+
     {
       title: "Micro-SaaS Platform",
       status: "Concept",
@@ -78,7 +103,6 @@ function Projects() {
               </div>
 
               <div>
-                {/* Clean Row of Tech Logos Only */}
                 <div className="d-flex align-items-center gap-3 mb-4 fs-3">
                   {project.logos.map((logo, lIndex) => (
                     <i 

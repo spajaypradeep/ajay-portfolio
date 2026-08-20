@@ -19,9 +19,9 @@ function SocialSidebar() {
       </div>
 
       <div className="d-flex flex-column align-items-center gap-4">
-        <a href="https://github.com" target="_blank" rel="noreferrer" className="themed-text fs-4"><i className="bi bi-github"></i></a>
-        <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="text-primary fs-4"><i className="bi bi-linkedin"></i></a>
-        <a href="https://twitter.com" target="_blank" rel="noreferrer" className="text-info fs-4"><i className="bi bi-twitter-x"></i></a>
+        <a href="https://github.com/spajaypradeep" target="_blank" rel="noreferrer" className="themed-text fs-4"><i className="bi bi-github"></i></a>
+        <a href="www.linkedin.com/in/ajay-pradeep-sp" target="_blank" rel="noreferrer" className="text-primary fs-4"><i className="bi bi-linkedin"></i></a>
+        <a href="https://www.instagram.com/spajaypradeep/" target="_blank" rel="noreferrer" className="text-info fs-4"><i className="bi bi-instagram"></i></a>
       </div>
     </div>
   );
